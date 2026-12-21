@@ -1,0 +1,1 @@
+# karinca-gizlilik
