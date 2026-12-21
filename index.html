@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karınca – Gizlilik Politikası ve Aydınlatma Metni</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:#1c2634;max-width:780px;margin:0 auto;padding:24px 18px 64px;background:#f6f8fb}
+  h1{font-size:26px;margin:0 0 4px} h2{font-size:19px;margin:30px 0 8px;color:#3f5f8f} p,li{font-size:16px}
+  .meta{color:#6a778a;font-size:14px;margin-bottom:20px} ul{padding-left:22px} li{margin:4px 0}
+  .box{background:#fff;border:1px solid #e1e6ee;border-radius:12px;padding:14px 18px;margin:14px 0}
+  a{color:#3f5f8f}
+</style>
+</head>
+<body>
+<h1>Karınca – Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p class="meta">Son güncelleme: 21 Aralık 2026 · Geçerli sürüm: Karınca 0.4.x ve sonrası (Android)</p>
+
+<div class="box"><strong>Kısaca:</strong> Karınca, gelir, gider, varlık ve borç bilgilerinizi <strong>yalnızca telefonunuzda</strong> saklar. Hesap açılmaz, bu veriler geliştiricinin veya üçüncü tarafların sunucularına gönderilmez, reklam ya da analiz amacıyla kullanılmaz.</div>
+
+<h2>1. Veri sorumlusu ve iletişim</h2>
+<p>Karınca'nın geliştiricisi <strong>Serkan YILDIRIM</strong>'dır (bireysel geliştirici; şirket değildir) ve uygulamanın tasarımından sorumludur. Uygulamada girdiğiniz finansal veriler geliştiriciye ulaşmadığı için bu veriler bakımından geliştirici bu verileri işlemez; yalnızca bize e-posta yoluyla gönderdiğiniz mesajlardaki kişisel veriler (ör. e-posta adresiniz) geliştirici tarafından işlenir.</p>
+<p>İletişim: <a href="mailto:karincabutce@gmail.com">karincabutce@gmail.com</a></p>
+
+<h2>2. Cihazınızda saklanan veriler</h2>
+<ul>
+  <li>Girdiğiniz gelir, gider, kategori, hesap, kredi kartı (yalnızca ad, hesap kesim ve son ödeme günü; kart numarası, CVV veya banka bilgisi istenmez), borç/alacak, varlık, ajanda etkinlikleri, notlar kendi girdiğiniz döviz/altın kurları ve uygulama ayarları (tema, renk, ay başlangıcı, kısa yollar).</li>
+  <li>Bu veriler telefonunuzdaki uygulama alanında bir veritabanı dosyasında tutulur. Uygulamayı silerseniz veya telefonu sıfırlarsanız silinir.</li>
+  <li>Telefonun otomatik Google yedeği Karınca için kapalıdır; veriler yalnızca sizin kendiniz aldığınız yedek dosyasında kalır.</li>
+  <li>Uygulama kilidi PIN'i, düz metin olarak değil, tuzlu bir özet (hash) olarak Android'in korumalı anahtar deposunda saklanır. Geliştirici dahil kimse PIN'inizi görüntüleyemez.</li>
+</ul>
+
+<h2>3. İnternet bağlantısı</h2>
+<p>Karınca kendi başına internet isteği yapmaz; hiçbir sunucuya veri göndermez ve sunucudan veri almaz. Döviz ve altın kurları internetten çekilmez, kullanıcı tarafından elle girilir. Kurlar bilgilendirme amaçlıdır ve gerçek piyasa fiyatlarından farklı olabilir.</p>
+<p>Tek istisna, isteğe bağlı “Sesle ekle” özelliğidir (aşağıda 4. bölüm): konuşma tanıma işlemi telefonunuzun sistem servisi tarafından yapılır.</p>
+
+<h2>4. İzinler ve nasıl kullanıldıkları</h2>
+<ul>
+  <li><strong>Mikrofon ve konuşma tanıma (isteğe bağlı):</strong> “Sesle ekle” özelliği için. Konuşma, telefonunuzun konuşma tanıma servisiyle (Android'de Google) metne çevrilir. Telefonunuzda çevrimdışı Türkçe dil paketi yüklü değilse ses, tanıma için Google'ın sunucularına gönderilebilir; bu işlem Google'ın koşullarına tabidir. Karınca sesi kaydetmez ve saklamaz, yalnızca tanınan metni forma yazar.</li>
+  <li><strong>Kamera ve fotoğraf seçici (isteğe bağlı):</strong> “Fişten ekle” için. Görseldeki yazı cihaz üzerinde (Google ML Kit metin tanıma) okunur; görsel cihazınızdan çıkmaz ve Karınca tarafından saklanmaz.</li>
+  <li><strong>Bildirimler ve tam zamanlı alarm:</strong> Ajanda etkinlikleri ve düzenli işlem hatırlatıcıları için, tamamen cihaz üzerinde.</li>
+  <li><strong>Biyometrik doğrulama (isteğe bağlı):</strong> Uygulama kilidi için. Doğrulama telefonun kendi sistemiyle yapılır; Karınca parmak izi veya yüz verisine erişmez.</li>
+</ul>
+<p>İzinleri istediğiniz zaman telefon ayarlarından geri alabilirsiniz.</p>
+
+<h2>5. Paylaşım, yedek ve dışa aktarma</h2>
+<ul>
+  <li>Yedek, PDF ve CSV dosyaları yalnızca siz “paylaş” dediğinizde, seçtiğiniz uygulama veya hesaba gönderilir.</li>
+  <li>Parola koymadığınız yedek ve CSV dosyaları verilerinizi şifresiz içerir. Parolalı yedek AES-256-GCM ile şifrelenir; parolayı unutursanız dosya açılamaz ve geliştirici kurtaramaz.</li>
+  <li>Geri bildirim sayfası, e-posta uygulamanızı hazır bir mesajla açar; göndermek size aittir. Mesaja yalnızca uygulama ve Android sürümü eklenir, finans verileriniz eklenmez.</li>
+  <li>Ana ekran widget'ı özet tutarları ana ekranda gösterir; isterseniz Ayarlar'dan tutarları gizleyebilirsiniz. “Ekran görüntüsünü engelle” seçeneği de Ayarlar'dadır.</li>
+</ul>
+
+<h2>6. Toplamadığımız veriler</h2>
+<p>Karınca reklam göstermez; reklam, analiz veya davranış izleme kütüphanesi içermez; konum, kişi listesi veya cihaz kimliği toplamaz; verilerinizi satmaz ve üçüncü taraflarla paylaşmaz.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Karınca genel kullanıma yönelik bir kişisel bütçe uygulamasıdır ve çocuklara yönelik değildir. Çocuklardan bilerek veri toplamayız (zaten hiçbir kullanıcı verisi toplamıyoruz).</p>
+
+<h2>8. Haklarınız (KVKK madde 11)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, bize ulaştırdığınız kişisel veriler (ör. e-posta mesajınız) hakkında bilgi isteme, düzeltme ve silme taleplerinizi yukarıdaki e-posta adresine iletebilirsiniz. Uygulama içindeki finans verileriniz yalnızca sizin cihazınızda olduğundan bunları dilediğiniz gibi görüntüleyebilir, dışa aktarabilir ve uygulamadan silebilirsiniz; geliştiricide bu verilerin bir kopyası yoktur. Ayrıca Kişisel Verileri Koruma Kurumu'na başvurma hakkınız saklıdır.</p>
+
+<h2>9. Finansal sorumluluk reddi</h2>
+<p>Uygulamadaki kurlar, hesaplamalar ve raporlar bilgilendirme amaçlıdır; yatırım danışmanlığı, vergi veya muhasebe tavsiyesi değildir. Ses ve fiş okuma sonuçları hatalı olabilir; kaydetmeden önce kontrol etmeniz gerekir.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu metin uygulama değiştikçe güncellenebilir; güncel sürüm bu adreste yayımlanır ve uygulamanın “Yasal Bilgilendirme” bölümünde yer alır.</p>
+</body>
+</html>
