@@ -14,9 +14,9 @@
 </head>
 <body>
 <h1>Karınca Bütçe – Gizlilik Politikası ve Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 22 Aralık 2026 · Geçerli sürüm: Karınca Bütçe 0.4.x ve sonrası (Android) · <a href="en.html">English</a></p>
+<p class="meta">Son güncelleme: 24 Aralık 2026 · Geçerli sürüm: Karınca Bütçe 0.7.x ve sonrası (Android) · <a href="en.html">English</a></p>
 
-<div class="box"><strong>Kısaca:</strong> Karınca Bütçe (bu metinde kısaca “Karınca”), gelir, gider, varlık ve borç bilgilerinizi <strong>yalnızca telefonunuzda</strong> saklar. Hesap açılmaz, bu veriler geliştiricinin veya üçüncü tarafların sunucularına gönderilmez, reklam ya da analiz amacıyla kullanılmaz.</div>
+<div class="box"><strong>Kısaca:</strong> Karınca Bütçe (bu metinde kısaca “Karınca”), gelir, gider, varlık ve borç bilgilerinizi <strong>yalnızca telefonunuzda</strong> saklar. Hesap açılmaz; sizin başlattığınız takvim eşitlemesi ve sesle ekleme dışında bu veriler geliştiricinin veya üçüncü tarafların sunucularına gönderilmez, reklam ya da analiz amacıyla kullanılmaz.</div>
 
 <h2>1. Veri sorumlusu ve iletişim</h2>
 <p>Karınca'nın geliştiricisi <strong>Serkan YILDIRIM</strong>'dır (bireysel geliştirici; şirket değildir) ve uygulamanın tasarımından sorumludur. Uygulamada girdiğiniz finansal veriler geliştiriciye ulaşmadığı için bu veriler bakımından geliştirici bu verileri işlemez; yalnızca bize e-posta yoluyla gönderdiğiniz mesajlardaki kişisel veriler (ör. e-posta adresiniz) geliştirici tarafından işlenir.</p>
@@ -25,19 +25,21 @@
 <h2>2. Cihazınızda saklanan veriler</h2>
 <ul>
   <li>Girdiğiniz gelir, gider, kategori, hesap, kredi kartı (yalnızca ad, hesap kesim ve son ödeme günü; kart numarası, CVV veya banka bilgisi istenmez), borç/alacak, varlık, ajanda etkinlikleri, notlar, kayıtlara kendi yazdığınız isteğe bağlı döviz/altın kurları ve uygulama ayarları (tema, renk, ay başlangıcı, kısa yollar, dil).</li>
-  <li>Bu veriler telefonunuzdaki uygulama alanında bir veritabanı dosyasında tutulur. Uygulamayı silerseniz veya telefonu sıfırlarsanız silinir.</li>
+  <li>Bu veriler telefonunuzdaki uygulama alanında şifreli bir veritabanı dosyasında tutulur (SQLCipher); şifreleme anahtarı Android'in korumalı anahtar deposundadır. Uygulamayı silerseniz veya telefonu sıfırlarsanız silinir.</li>
   <li>Telefonun otomatik Google yedeği Karınca için kapalıdır; veriler yalnızca sizin kendiniz aldığınız yedek dosyasında kalır.</li>
   <li>Uygulama kilidi PIN'i, düz metin olarak değil, tuzlu bir özet (hash) olarak Android'in korumalı anahtar deposunda saklanır. Geliştirici dahil kimse PIN'inizi görüntüleyemez.</li>
 </ul>
 
 <h2>3. İnternet bağlantısı</h2>
 <p>Karınca kendi başına internet isteği yapmaz; hiçbir sunucuya veri göndermez ve sunucudan veri almaz. Döviz ve altın kurları internetten çekilmez, kullanıcı tarafından elle girilir. Kurlar bilgilendirme amaçlıdır ve gerçek piyasa fiyatlarından farklı olabilir.</p>
-<p>Tek istisna, isteğe bağlı “Sesle ekle” özelliğidir (aşağıda 4. bölüm): konuşma tanıma işlemi telefonunuzun sistem servisi tarafından yapılır.</p>
+<p>Uygulamanın internet izni yoktur. Yalnızca siz kullanırsanız devreye giren iki özellikte, veriler telefonunuzun kendi servisleri aracılığıyla cihaz dışına çıkabilir (aşağıda 4. bölüm): “Sesle ekle” (konuşma tanıma servisi) ve Google Takvim eşitlemesi (telefonunuzun takvimi).</p>
 
 <h2>4. İzinler ve nasıl kullanıldıkları</h2>
 <ul>
   <li><strong>Mikrofon ve konuşma tanıma (isteğe bağlı):</strong> “Sesle ekle” özelliği için. Konuşma, telefonunuzun konuşma tanıma servisiyle (Android'de Google) metne çevrilir. Telefonunuzda çevrimdışı Türkçe dil paketi yüklü değilse ses, tanıma için Google'ın sunucularına gönderilebilir; bu işlem Google'ın koşullarına tabidir. Karınca sesi kaydetmez ve saklamaz, yalnızca tanınan metni forma yazar.</li>
   <li><strong>Kamera ve fotoğraf seçici (isteğe bağlı):</strong> “Fişten ekle” için. Görseldeki yazı cihaz üzerinde (Google ML Kit metin tanıma) okunur; görsel cihazınızdan çıkmaz ve Karınca tarafından saklanmaz.</li>
+  <li><strong>Takvim (isteğe bağlı):</strong> Yalnızca Google Takvim eşitlemesini siz başlatırsanız istenir. Ajanda kayıtlarınızın başlığı, tarihi, saati ve notu onay ekranında gösterilen Google takviminize yazılır; o takvimdeki etkinlikler de Ajanda'ya alınır. Yazılanlar arasında ödeme hatırlatmaları ve içlerindeki tutarlar da olabilir. Bu takvim Google hesabınızla eşitlendiği için bu bilgiler Google'a iletilir ve Google'ın koşullarına tabidir. Geliştirici bu verilere erişmez.</li>
+  <li><strong>Ekstre yükleme (isteğe bağlı, izin gerektirmez):</strong> Seçtiğiniz PDF cihaz üzerinde okunur; dosya hiçbir yere gönderilmez ve saklanmaz. Yalnızca onayladığınız harcamalar kaydedilir.</li>
   <li><strong>Bildirimler ve tam zamanlı alarm:</strong> Ajanda etkinlikleri ve düzenli işlem hatırlatıcıları için, tamamen cihaz üzerinde.</li>
   <li><strong>Biyometrik doğrulama (isteğe bağlı):</strong> Uygulama kilidi için. Doğrulama telefonun kendi sistemiyle yapılır; Karınca parmak izi veya yüz verisine erişmez.</li>
 </ul>

@@ -14,9 +14,9 @@
 </head>
 <body>
 <h1>Karınca Bütçe – Privacy Policy</h1>
-<p class="meta">Last updated: December 22, 2026 · Applies to: Karınca Bütçe 0.4.x and later (Android) · <a href="index.html">Türkçe</a></p>
+<p class="meta">Last updated: December 24, 2026 · Applies to: Karınca Bütçe 0.7.x and later (Android) · <a href="index.html">Türkçe</a></p>
 
-<div class="box"><strong>In short:</strong> Karınca Bütçe (“Karınca” in this text) stores your income, expense, asset and debt information <strong>only on your phone</strong>. No account is created, this data is not sent to the servers of the developer or third parties, and it is not used for advertising or analytics.</div>
+<div class="box"><strong>In short:</strong> Karınca Bütçe (“Karınca” in this text) stores your income, expense, asset and debt information <strong>only on your phone</strong>. No account is created; apart from calendar sync and voice input that you start yourself, this data is not sent to the servers of the developer or third parties, and it is not used for advertising or analytics.</div>
 
 <h2>1. Data controller and contact</h2>
 <p>Karınca is developed by <strong>Serkan YILDIRIM</strong> (an individual developer, not a company). Because the financial data you enter in the app never reaches the developer, the developer does not process it; only personal data in messages you send us by email (for example your email address) is processed by the developer.</p>
@@ -25,19 +25,21 @@
 <h2>2. Data stored on your device</h2>
 <ul>
   <li>The income, expenses, categories, accounts, credit cards (only the name, statement day and due day; no card number, CVV or bank information is requested), debts/receivables, assets, agenda events and notes you enter, optional foreign currency/gold rates you write on records yourself, and app settings (theme, color, month start, shortcuts, language).</li>
-  <li>This data is kept in a database file in the app's storage area on your phone. It is deleted if you uninstall the app or reset the phone.</li>
+  <li>This data is kept in an encrypted database file (SQLCipher) in the app's storage area on your phone; the encryption key is in Android's protected key store. It is deleted if you uninstall the app or reset the phone.</li>
   <li>The phone's automatic Google backup is turned off for Karınca; your data stays only in the backup files you make yourself.</li>
   <li>The app lock PIN is not stored as plain text but as a salted hash in Android's protected key store. Nobody, including the developer, can view your PIN.</li>
 </ul>
 
 <h2>3. Internet connection</h2>
 <p>Karınca does not make internet requests on its own; it sends no data to any server and receives no data from any server. Foreign currency and gold rates are not fetched from the internet; they are entered manually by the user. Rates are for information only and may differ from real market prices.</p>
-<p>The only exception is the optional "Add by Voice" feature (section 4 below): speech recognition is performed by your phone's system service.</p>
+<p>The app does not have the internet permission. With two features, and only if you use them, data may leave the device through your phone's own services (section 4 below): "Add by Voice" (speech recognition service) and Google Calendar sync (your phone's calendar).</p>
 
 <h2>4. Permissions and how they are used</h2>
 <ul>
   <li><strong>Microphone and speech recognition (optional):</strong> for the "Add by Voice" feature. Speech is converted to text by your phone's speech recognition service (Google on Android). If the offline Turkish language pack is not installed on your phone, the audio may be sent to Google's servers for recognition; this is subject to Google's terms. Karınca does not record or store audio; it only writes the recognized text into the form.</li>
   <li><strong>Camera and photo picker (optional):</strong> for "Add from Receipt". The text in the image is read on the device (Google ML Kit text recognition); the image does not leave your device and is not stored by Karınca.</li>
+  <li><strong>Calendar (optional):</strong> requested only if you start Google Calendar sync. The title, date, time and note of your agenda items are written to your Google calendar shown on the confirmation screen, and events in that calendar are added to the Agenda. These may include payment reminders and the amounts in them. Because this calendar syncs with your Google account, this information is sent to Google and is subject to Google's terms. The developer has no access to it.</li>
+  <li><strong>Statement import (optional, no permission needed):</strong> the PDF you choose is read on the device; the file is not sent anywhere and is not stored. Only the expenses you confirm are saved.</li>
   <li><strong>Notifications and exact alarms:</strong> for agenda events and recurring item reminders, entirely on the device.</li>
   <li><strong>Biometric authentication (optional):</strong> for the app lock. Verification is done by the phone's own system; Karınca does not access fingerprint or face data.</li>
 </ul>
